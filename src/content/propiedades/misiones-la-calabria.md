@@ -15,6 +15,7 @@ precio: 380000
 moneda: USD
 ambientes: 4
 dormitorios: 3
+banos: 3
 cocheras: 1
 sup_total: 185
 lote: 245
