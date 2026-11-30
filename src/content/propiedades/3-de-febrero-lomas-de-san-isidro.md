@@ -30,20 +30,19 @@ caracteristicas:
   - Cochera
   - Playroom
 galeria:
-  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-01.webp
-  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-02.webp
-  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-03.webp
-  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-04.webp
-  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-05.webp
-  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-06.webp
-  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-07.webp
-  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-08.webp
-  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-09.webp
-  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-10.webp
-  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-11.webp
-  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-12.webp
-  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-13.webp
-  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-14.webp
+  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-v2-01.webp
+  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-v2-02.webp
+  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-v2-03.webp
+  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-v2-04.webp
+  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-v2-05.webp
+  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-v2-06.webp
+  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-v2-07.webp
+  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-v2-08.webp
+  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-v2-09.webp
+  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-v2-10.webp
+  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-v2-11.webp
+  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-v2-12.webp
+  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-v2-13.webp
 planos:
   - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-plano-planta-baja.webp
   - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-plano-planta-alta.webp
