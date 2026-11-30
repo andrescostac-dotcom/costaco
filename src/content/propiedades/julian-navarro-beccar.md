@@ -2,23 +2,22 @@
 titulo: Julián Navarro — Casa en Beccar
 resumen: Proyecto de refacción súper atractivo en los Altos de Beccar.
 estado: Reservada
+publicada: true
+destacada: false
 operacion: Venta
 tipo: Casa
 direccion: Julián Navarro 2954
-ubicacion: '{"type": "Point", "coordinates": [-58.5562012, -34.4741414]}'
 barrio: Altos de Beccar
 localidad: San Isidro
+ubicacion: '{"type": "Point", "coordinates": [-58.5562012, -34.4741414]}'
 precio: 300000
 moneda: USD
 ambientes: 4
 dormitorios: 3
-banos: 2
+banos: 3
 sup_cubierta: 160
 lote: 205
 jardin: 48
-publicada: true
-destacada: false
-orden: 9
 caracteristicas:
   - Jardín
   - Parrilla
@@ -41,7 +40,9 @@ terminaciones:
   - Aberturas de PVC blanco con DVH
   - Pisos de porcelanato VITE
   - Griferías y sanitarios Ferrum y FV
-  - Instalaciones de agua, gas y electricidad completamente nuevas con cañerías Acqua System y Sigas
+  - Instalaciones de agua, gas y electricidad completamente nuevas con cañerías
+    Acqua System y Sigas
+orden: 9
 ---
 Superficie cubierta total de 160 m² (140 m² cubiertos + 20 m² de galería), jardín de 48 m² y lote de 205 m².
 
