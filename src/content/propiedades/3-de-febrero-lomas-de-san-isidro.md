@@ -31,8 +31,8 @@ caracteristicas:
   - Playroom
 galeria:
   - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-v2-01.webp
-  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-v2-02.webp
-  - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-v2-03.webp
+  - /uploads/propiedades/3feb-contrafrente.png
+  - /uploads/propiedades/3feb-contrafrente-1.png
   - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-v2-04.webp
   - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-v2-05.webp
   - /uploads/propiedades/3-de-febrero-lomas-de-san-isidro-v2-06.webp
