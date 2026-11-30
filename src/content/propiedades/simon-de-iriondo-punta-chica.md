@@ -15,7 +15,7 @@ precio: 425000
 moneda: USD
 ambientes: 5
 dormitorios: 3
-banos: 2
+banos: 3
 cocheras: 1
 sup_cubierta: 173
 lote: 282
