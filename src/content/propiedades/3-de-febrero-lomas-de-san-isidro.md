@@ -1,27 +1,27 @@
 ---
 titulo: 3 de Febrero — Casa en Lomas de San Isidro
-resumen: Espectacular casa 6 ambientes a estrenar en Lomas de San Isidro con jardín, parrilla y doble cochera.
+resumen: Espectacular casa 6 ambientes a estrenar en Lomas de San Isidro con
+  jardín, parrilla y doble cochera.
 estado: En Obra
+publicada: true
+destacada: true
 operacion: Venta
 tipo: Casa
 direccion: 3 de Febrero 1807, esquina Clark
-ubicacion: '{"type": "Point", "coordinates": [-58.5407279, -34.4817506]}'
 barrio: Lomas de San Isidro
 localidad: San Isidro
+ubicacion: '{"type": "Point", "coordinates": [-58.5407279, -34.4817506]}'
 precio: 550000
 moneda: USD
 ambientes: 6
 dormitorios: 4
-banos: 2
+banos: 3
 cocheras: 2
 sup_total: 230
 sup_cubierta: 210
 lote: 310
 jardin: 126
 entrega: Diciembre 2026
-publicada: true
-destacada: true
-orden: 4
 caracteristicas:
   - A estrenar
   - Jardín
@@ -52,8 +52,10 @@ terminaciones:
   - Aberturas de PVC blanco o negro con doble vidrio hermético (DVH)
   - Pisos de porcelanato VITE
   - Griferías y sanitarios Ferrum y FV
-  - Instalaciones de agua, gas y electricidad 100% nuevas con cañerías Acqua System y Sigas
+  - Instalaciones de agua, gas y electricidad 100% nuevas con cañerías Acqua
+    System y Sigas
   - Muebles, cocina, vestidor, amoblamiento y mesadas a medida
+orden: 4
 ---
 En un lote de 310 m², con 230 m² de superficie total, 126 m² de jardín y dos cocheras, te presentamos esta excelente oportunidad de comprar tu casa en pleno Lomas de San Isidro. Ubicada en 3 de Febrero esquina Clark, en una de las zonas más buscadas.
 
