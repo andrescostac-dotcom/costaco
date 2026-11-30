@@ -1,26 +1,26 @@
 ---
 titulo: Chubut — Casa en Lomas de San Isidro
-resumen: Oportunidad única de casa 6 ambientes a estrenar en la mejor zona de Lomas de San Isidro, a cuatro cuadras del Jockey Club.
+resumen: Oportunidad única de casa 6 ambientes a estrenar en la mejor zona de
+  Lomas de San Isidro, a cuatro cuadras del Jockey Club.
 estado: Vendida
+publicada: true
+destacada: false
 operacion: Venta
 tipo: Casa
 direccion: Chubut 1484
-ubicacion: '{"type": "Point", "coordinates": [-58.5332091, -34.4803903]}'
 barrio: Lomas de San Isidro
 localidad: San Isidro
+ubicacion: '{"type": "Point", "coordinates": [-58.5332091, -34.4803903]}'
 precio: 440000
 moneda: USD
 ambientes: 6
 dormitorios: 4
-banos: 2
+banos: 3
 cocheras: 1
 sup_total: 186
 sup_cubierta: 186
 lote: 186
 entrega: Abril 2027
-publicada: true
-destacada: false
-orden: 1
 caracteristicas:
   - A estrenar
   - Jardín
@@ -46,8 +46,10 @@ terminaciones:
   - Aberturas de PVC blanco o negro con doble vidrio hermético (DVH)
   - Pisos de porcelanato VITE
   - Griferías y sanitarios Ferrum y FV
-  - Instalaciones de agua, gas y electricidad 100% nuevas con cañerías Acqua System y Sigas
+  - Instalaciones de agua, gas y electricidad 100% nuevas con cañerías Acqua
+    System y Sigas
   - Muebles, cocina, vestidor, amoblamiento y mesadas a medida
+orden: 1
 ---
 Ubicada en una de las mejores zonas de Lomas de San Isidro, a cuatro cuadras del Jockey Club, esta es tu oportunidad de vivir en el barrio donde querés estar, en una casa nueva y 100% pensada para tu familia. Lote de 186 m², 186 m² construidos, jardín, garage y parrilla.
 
