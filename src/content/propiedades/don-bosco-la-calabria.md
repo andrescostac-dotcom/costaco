@@ -2,24 +2,23 @@
 titulo: Don Bosco — Casa en La Calabria
 resumen: Casa a estrenar refaccionada a nueva con un jardín de más de 100 m².
 estado: Vendida
+publicada: true
+destacada: false
 operacion: Venta
 tipo: Casa
 direccion: Don Bosco 674
-ubicacion: '{"type": "Point", "coordinates": [-58.5259762, -34.4730292]}'
 barrio: La Calabria
 localidad: San Isidro
+ubicacion: '{"type": "Point", "coordinates": [-58.5259762, -34.4730292]}'
 precio: 430000
 moneda: USD
 ambientes: 6
 dormitorios: 4
-banos: 2
+banos: 3
 sup_cubierta: 212
 lote: 245
 jardin: 103
 entrega: Octubre 2026
-publicada: true
-destacada: false
-orden: 6
 caracteristicas:
   - A estrenar
   - Jardín
@@ -40,8 +39,10 @@ terminaciones:
   - Preinstalación de aire acondicionado en todos los ambientes
   - Pisos de porcelanato ILVA
   - Griferías y artefactos sanitarios Ferrum y FV
-  - Instalaciones de agua, gas y electricidad completamente nuevas, con cañerías Acqua System y Sigas
+  - Instalaciones de agua, gas y electricidad completamente nuevas, con cañerías
+    Acqua System y Sigas
   - Pileta (opcional)
+orden: 6
 ---
 Superficie cubierta total de 212 m² (199 m² cubiertos + 26 m² de galería + 12 m² de terraza), jardín de 103 m² y lote de 245 m².
 
