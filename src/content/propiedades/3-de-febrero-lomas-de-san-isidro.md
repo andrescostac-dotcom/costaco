@@ -1,7 +1,7 @@
 ---
 titulo: 3 de Febrero — Casa en Lomas de San Isidro
-resumen: Espectacular casa 6 ambientes a estrenar en Lomas de San Isidro con
-  jardín, parrilla y doble cochera.
+resumen: Espectacular casa 6 ambientes a Estrenar en Lomas de San Isidro con
+  lindismo jardín, parrilla y doble cochera.
 estado: En Obra
 publicada: true
 destacada: true
