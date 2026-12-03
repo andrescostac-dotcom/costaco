@@ -11,7 +11,7 @@ direccion: Caseros 3518
 barrio: Olivos
 localidad: Vicente López
 ubicacion: '{"type": "Point", "coordinates": [-58.5012238, -34.5074307]}'
-precio: 450000
+precio: 445000
 moneda: USD
 ambientes: 5
 dormitorios: 3
